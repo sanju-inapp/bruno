@@ -7,7 +7,7 @@
     },
     "require": {
         "laravel/framework": "~10.0|~11.0|~12.0",
-        "optimus/architect": "2.0.*"
+        "sanju-inapp/architect": "^1.0"
     },
     "require-dev": {
         "mockery/mockery": "1.6.*",
