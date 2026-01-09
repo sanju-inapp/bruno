@@ -1,0 +1,21 @@
+{
+    "name": "sanju-inapp/bruno",
+    "autoload": {
+        "psr-4": {
+            "Optimus\\Bruno\\": "src/"
+        }
+    },
+    "require": {
+        "laravel/framework": "~10.0|~11.0|~12.0",
+        "optimus/architect": "2.0.*"
+    },
+    "require-dev": {
+        "mockery/mockery": "1.6.*",
+        "orchestra/testbench": "^10.0",
+        "phpunit/phpunit": "^11.0",
+        "php-coveralls/php-coveralls": "2.7.*"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "license": "MIT"
+}
